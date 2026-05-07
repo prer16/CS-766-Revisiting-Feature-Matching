@@ -1,0 +1,8 @@
+# Core dependencies for the comparative feature-matching project.
+# Note: Use the cloned SuperGluePretrainedNetwork for model code and weights.
+numpy>=1.21
+matplotlib>=3.5
+torch>=1.12
+opencv-python>=4.7
+scipy>=1.8
+streamlit>=1.30

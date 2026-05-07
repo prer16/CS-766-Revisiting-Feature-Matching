@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs and local env files
+*.log
+.env
+
+# Build artifacts
+build/
+dist/
+
+# Project-generated data and outputs
+data/outputs/
+data/transformed/
+results/plots/
+results/visuals/
+results/visuals_robustness/
