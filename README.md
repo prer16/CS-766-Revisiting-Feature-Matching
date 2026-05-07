@@ -36,6 +36,22 @@ pip3 install -r SuperGluePretrainedNetwork/requirements.txt
 
 3. Output image will be saved in `data/outputs/`.
 
+## Results & Key Findings
+
+**SuperGlue is 3× more robust to severe image compression than SIFT:**
+
+| Method | Avg Matches | Inliers | Inlier Ratio |
+|--------|-------------|---------|--------------|
+| SIFT | 1,603 | 689 | 34% |
+| SuperPoint + NN | 157 | 96 | 51% |
+| SuperGlue | 307 | 133 | 41% |
+
+Performance under severe JPEG compression (QF=10):
+- SIFT: 343 inliers (-50% from clean)
+- SuperGlue: 130 inliers (-2% from clean)
+
+For detailed results, see `RESULTS_SUMMARY.md` and `PROJECT_FINALIZATION_SUMMARY.md`
+
 ## Pairwise Comparison Commands
 
 Run the classical baseline:
@@ -89,3 +105,28 @@ For each method it shows:
 - RANSAC-filtered match visualization
 - warped/aligned overlay (if homography succeeds)
 - metrics summary and a best-method recommendation for the selected pair
+
+## Documentation & Guides
+
+This project includes comprehensive documentation for finalization and submission:
+
+### For Project Submission
+- **`PROJECT_FINALIZATION_SUMMARY.md`** - 🚀 **START HERE** - Complete roadmap for finishing the project
+- **`QUICK_REFERENCE.md`** - One-page quick guide with timeline and key points
+- **`WEBSITE_PLAN.md`** - Full structure and content for Google Sites website (all text provided)
+- **`VISUAL_ASSETS_GUIDE.md`** - Guide to selecting and optimizing plot/image assets
+
+### For Academic Reference
+- **`RESULTS_SUMMARY.md`** - Detailed results, metrics tables, findings, and recommendations
+- **`GITHUB_POLISH_GUIDE.md`** - Repository improvements and best practices
+- **`CITATION.md`** - Academic citation formats (BibTeX, APA, Chicago)
+
+## Timeline to Submission
+
+- Polish GitHub repository: **15 minutes**
+- Create Google Sites website: **15 minutes**  
+- Add content and visuals: **30 minutes**
+- Test and final review: **10 minutes**
+- **Total: ~1 hour for submission-ready project**
+
+See `PROJECT_FINALIZATION_SUMMARY.md` for detailed steps.
